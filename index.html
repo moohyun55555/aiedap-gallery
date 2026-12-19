@@ -151,7 +151,7 @@ button{font:inherit;color:inherit;cursor:pointer}
  </div>
  <div class="good step" data-step="3">
   <div class="disc" style="--c:var(--t-blu)"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="38" cy="36" r="13" fill="#fff"/><path d="M14 82c0-15 11-26 24-26s24 11 24 26z" fill="#fff"/><circle cx="66" cy="40" r="12" fill="#5a34e6"/><path d="M44 84c0-14 10-24 22-24s22 10 22 24z" fill="#5a34e6"/></svg></div>
-  <h3>동료와의 연결</h3><p>서로 연결고리가 생겨요.</p>
+  <h3>동료와의 연결</h3><p>새로운 연결고리가 생긴다.</p>
  </div>
 </div>
 </section>
@@ -274,6 +274,60 @@ body.admin .ed:hover{outline-color:var(--t-lav)}
  <div class="fit gallery" id="g2"></div>
  <p class="gempty">아직 올라온 카드가 없어요</p>
 </div>
+</section>
+
+<!-- 2부 · 지속적인 교류 -->
+<section class="slide grow" data-sec="2">
+<style>
+.grow{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:4vw}
+.grow h2{font-size:clamp(32px,3.9vw,82px);line-height:1.28;letter-spacing:-.03em}
+.grow p{margin:1.2em 0 0;font-size:clamp(18px,1.55vw,32px);line-height:1.6;font-weight:600;max-width:24em;color:var(--ink)}
+.loop{width:100%;height:auto;max-height:76vh}
+.loop .ring{fill:none;stroke:var(--mute);stroke-width:3;stroke-dasharray:2 12;stroke-linecap:round;opacity:.7}
+.loop .tip{fill:var(--mute);opacity:.85}
+.loop .node{filter:drop-shadow(0 10px 14px rgb(70 45 150/.18))}
+.loop .lab{font:800 26px Pretendard,sans-serif;fill:var(--ink);text-anchor:middle;letter-spacing:-.5px}
+.loop .hub{fill:var(--vio)}
+@media(max-width:860px){.grow{grid-template-columns:1fr;overflow-y:auto}.loop{max-height:42vh}}
+</style>
+<div>
+ <h2>한 번의 만남을 넘어,<br><span class="hl">지속적인 교류와 성장으로</span></h2>
+ <p>AIEDAP의 멘토링·자체 연수·간담회를 연계 및 통합하여 지속적인 배움과 나눔의 장으로 운영</p>
+</div>
+<svg class="loop" viewBox="0 0 600 560" role="img" aria-label="멘토링, 자체 연수, 간담회가 하나의 고리로 이어져 계속 돌아가는 그림">
+ <circle class="ring" cx="300" cy="290" r="178"/>
+ <path class="tip" d="M461.7 214.0L456.6 189.2L442.7 197.2z"/>
+ <path class="tip" d="M285.0 468.0L309.0 476.0L309.0 460.0z"/>
+ <path class="tip" d="M153.3 188.0L134.4 204.8L148.3 212.8z"/>
+ <g class="node">
+  <circle cx="300" cy="112" r="78" fill="#cfc2f8"/>
+  <circle cx="282" cy="92" r="17" fill="#fff"/><path d="M250 146c0-20 14-34 32-34s32 14 32 34z" fill="#fff"/>
+  <circle cx="326" cy="104" r="12" fill="#5a34e6"/><path d="M304 146c0-14 10-24 22-24s22 10 22 24z" fill="#5a34e6"/>
+ </g>
+ <text class="lab" x="300" y="224">멘토링</text>
+ <g class="node">
+  <circle cx="454" cy="380" r="78" fill="#f7d86c"/>
+  <rect x="410" y="342" width="88" height="56" rx="5" fill="#fff"/>
+  <path d="M422 386l18-16 14 10 22-22" fill="none" stroke="#5a34e6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M454 398v16M436 420h36" stroke="#28223f" stroke-width="5" stroke-linecap="round"/>
+ </g>
+ <text class="lab" x="454" y="492">자체 연수</text>
+ <g class="node">
+  <circle cx="146" cy="380" r="78" fill="#abc2f1"/>
+  <ellipse cx="146" cy="410" rx="46" ry="12" fill="#fff"/>
+  <path d="M106 340h40a8 8 0 0 1 8 8v18a8 8 0 0 1-8 8h-24l-12 9v-9h-4a8 8 0 0 1-8-8v-18a8 8 0 0 1 8-8z" fill="#fff"/>
+  <path d="M188 352h-34a7 7 0 0 0-7 7v15a7 7 0 0 0 7 7h20l10 8v-8h4a7 7 0 0 0 7-7v-15a7 7 0 0 0-7-7z" fill="#5a34e6"/>
+  <circle cx="114" cy="357" r="3.5" fill="#5a34e6"/><circle cx="126" cy="357" r="3.5" fill="#5a34e6"/><circle cx="138" cy="357" r="3.5" fill="#5a34e6"/>
+ </g>
+ <text class="lab" x="146" y="492">간담회</text>
+ <g transform="translate(0 16)">
+ <circle class="hub" cx="300" cy="300" r="58"/>
+ <g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round">
+  <path d="M272 290a30 30 0 0 1 52-16"/><path d="M328 310a30 30 0 0 1-52 16"/>
+ </g>
+ <path d="M326 258l2 20-19-5z" fill="#fff"/><path d="M274 342l-2-20 19 5z" fill="#fff"/>
+ </g>
+</svg>
 </section>
 
 <!-- 2부 · 넘어가는 말 -->
@@ -406,7 +460,7 @@ body.admin .art:hover .hide,body.admin .art:focus-within .hide{display:block}
   <li><button type="button" data-go="3">AIEDAP에게 바란다</button></li>
   <li><button type="button" data-go="4">마무리</button></li>
  </ol>
- <span id="pg">1 / 11</span>
+ <span id="pg">1 / 12</span>
  <button class="nb" id="next" type="button" aria-label="다음">›</button>
  <button class="nb" id="fs" type="button" aria-label="전체 화면"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button>
  <button class="nb" id="gear" type="button" aria-label="발표자 메뉴"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
