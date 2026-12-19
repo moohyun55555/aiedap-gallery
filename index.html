@@ -813,7 +813,7 @@ $('#timer').onclick = () => {
 };
 
 /* ───── QR ───── */
-function writeURL() { const here = location.href.split('#')[0]; return (/(^|\.)github\.io$/.test(location.hostname) ? here : CONFIG.liveUrl) + '#write'; }
+function writeURL() { return CONFIG.liveUrl + '#write'; }
 function drawQR() {
   const url = writeURL();
   $$('.qr').forEach(b => {
